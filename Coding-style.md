@@ -1165,7 +1165,8 @@ class or member, that comment is written as Javadoc instead (using <code>/**</co
 7.1.2, 7.1.3, and 7.2, though it is of course recommended.</p>
 
  
-**Reference**
+**Reference:**
+
 https://github.com/google/styleguide
 </div> 
 </div>

@@ -10,7 +10,7 @@ No meeting scheduled
 **## Sprint 2**<br>
 <b> Week 4 </b><br>
 
-No meeting scheduled
+No meeting scheduled <br>
 
 <b> Week 5</b><br>
 We got meeting in <b> Room 4.36 (Ingkarni Wardli) at 11:30 am on Thursday 24th Aug 2017.</b>

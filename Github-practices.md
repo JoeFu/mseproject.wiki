@@ -1,0 +1,1 @@
+Describe all best practices related to Github

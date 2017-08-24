@@ -19,6 +19,13 @@ How to use the Website?
 <li> You can click 'Export to CSV' if you need selected data
 <li> Generate report
 
+If you want to know how we implement the website, please follow the following link below:
+
+<li> <a href="https://github.com/JoeFu/mseproject/wiki/Coding-style"> Coding style </a>
+<li> <a href="https://github.com/JoeFu/mseproject/wiki/Meeting-minutes"> Meeting minutes </a>
+
+
+  
 
 More information, please see: <a href="http://studata.tk/about.html">About us</a>.<br>
 Before you using the website, Please read <a href="http://studata.tk/privacy.html">Privacy </a> & <a href = "http://studata.tk/terms.html">Terms</a> .

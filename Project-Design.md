@@ -16,6 +16,9 @@ Data from the two data sources: Moodle Forum and Web Submission are imported fro
 
 The following picture is the architecture of the website:
 
+![Website Application Architecture](https://github.com/JoeFu/mseproject/blob/master/Documents/UI%20design/Website_Application_Architecture.jpg)
+
+As soon as users perform actions on the user interface, ajax requests are proceeded by PHP methods before making queries to retrieve data from tables in database. The results, which are returned from those queries, are sent to PHP before rendering them on the UI. 
 
 ## 4. DataImporter tool architecture
 

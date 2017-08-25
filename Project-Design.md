@@ -17,4 +17,10 @@ Data from the two data sources: Moodle Forum and Web Submission are imported fro
 The following picture is the architecture of the website:
 
 
+## 4. DataImporter tool architecture
 
+The following picture is the architecture of the tool for importing data from data sources:
+
+![DataImporter Tool Architecture](https://github.com/JoeFu/mseproject/blob/master/Documents/UI%20design/DataImporterTool_Architecture.png)
+
+On the user interface, which is written by using Swing library, users select the data source file(Excel format for Moodle Forum and Text format for Web Submission) and then make a JSON request to Restful API to conduct a query to save data into tables of database. The Restful API module is mainly implemented by utilizing Jersey Framework while the database is supported by MySQL server.

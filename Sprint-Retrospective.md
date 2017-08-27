@@ -27,7 +27,11 @@ What should we have done better?
 
 Improvement:
 We can have sprint planning meetings at the start of each sprint to discuss the estimates of all the issues, assign the issues and the person who will be doing it.
+
+
+
 **Zeqi Fu**
+
 What did we do well?
 
 - We are using and follow the structure of using Version control and project hosting.

@@ -11,26 +11,9 @@
 <div class="main_body">
 
 <h2 id="s1-introduction">1 Introduction</h2>
-<p>We mostly apply Google coding style in our project.</p>
+<p>As developers, we actually want our codes to follow an appropriate and consistent standard. And below is the description of coding convention which bases on Oracle coding conventions.</p>
 
-**Reference:**
-
-https://github.com/google/styleguide
-
-
-<p>This document serves as the <strong>complete</strong> definition of Google's coding standards for
-source code in the Java&#8482; Programming Language. A Java source file is described as being <em>in
-Google Style</em> if and only if it adheres to the rules herein.</p>
-
-<p>Like other programming style guides, the issues covered span not only aesthetic issues of
-formatting, but other types of conventions or coding standards as well. However, this document
-focuses primarily on the <strong>hard-and-fast rules</strong> that we follow universally, and
-avoids giving <em>advice</em> that isn't clearly enforceable (whether by human or tool).
-</p>
-
-
-
-<h3 id="s1.1-terminology">1.1 Terminology notes</h3>
+<h3 id="s1.1-terminology">1.1 File Names</h3>
 
 <p>In this document, unless otherwise clarified:</p>
 

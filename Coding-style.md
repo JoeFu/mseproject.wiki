@@ -11,6 +11,12 @@
 <div class="main_body">
 
 <h2 id="s1-introduction">1 Introduction</h2>
+<p>We mostly apply Google coding style in our project.</p>
+
+**Reference:**
+
+https://github.com/google/styleguide
+
 
 <p>This document serves as the <strong>complete</strong> definition of Google's coding standards for
 source code in the Java&#8482; Programming Language. A Java source file is described as being <em>in
@@ -1165,9 +1171,6 @@ class or member, that comment is written as Javadoc instead (using <code>/**</co
 7.1.2, 7.1.3, and 7.2, though it is of course recommended.</p>
 
  
-**Reference:**
-
-https://github.com/google/styleguide
 </div> 
 </div>
 </body>

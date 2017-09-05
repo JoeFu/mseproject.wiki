@@ -14,3 +14,5 @@ The DataImporter tool is primarily used for importing data from various data sou
 ![Browse data file](https://github.com/JoeFu/mseproject/blob/master/Documents/User%20Manual/DataImporter%20tool/BrowseDataFile.png)
 
 4. Finally, the data is imported into database.
+
+![Inserted successfully](https://github.com/JoeFu/mseproject/blob/master/Documents/User%20Manual/DataImporter%20tool/DataSavedSuccessfully.png)

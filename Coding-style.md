@@ -14,9 +14,9 @@
 <p>As developers, we actually want our codes to follow an appropriate and consistent standard. And below is the description of coding convention which bases on Oracle coding conventions.</p>
 
 <h2 id="s1-introduction">2 Coding Convention</h2>
-<p>Refer to [https://github.com/JoeFu/mseproject/blob/master/Documents/Coding%20convention/codeconventions-150003.pdf](coding convention) for the coding style</p>
+<p>Refer to the following link for the coding style</p>
 
-
+[codeconventions-150003.pdf](https://github.com/JoeFu/mseproject/blob/master/Documents/Coding%20convention/codeconventions-150003.pdf)
  
 </div> 
 </div>

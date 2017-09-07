@@ -5,7 +5,7 @@
 
 <h2 id="s1-introduction">1 Introduction</h2>
 
-<p>We basically choose Google Style for our project and below is the content of its coding conventions in Java programming language</p>
+<p>We basically choose Google Style for our project and below is the content of its coding conventions in Java programming language.</p>
 <h3 id="s1.1-terminology">1.1 Terminology notes</h3>
 
 <p>In this document, unless otherwise clarified:</p>

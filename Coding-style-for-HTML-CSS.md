@@ -7,7 +7,7 @@
 <h1>Google HTML/CSS Style Guide</h1>
 <h2 id="Background">1 Background</h2>
 
-<p></p>
+<p>We basically choose Google Style for our project and below is the content of its coding conventions in HTML-CSS programming language.</p>
 
 <p>This document defines formatting and style rules for HTML and CSS. It aims at
 improving collaboration, code quality, and enabling supporting infrastructure.

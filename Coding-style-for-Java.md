@@ -1,35 +1,11 @@
 
 <!DOCTYPE html>
 <html>
-<head>
-<meta http-equiv="content-type" content="text/html; charset=UTF-8">
-<title>Google Java Style Guide</title>
-<link rel="stylesheet" type="text/css" href="javaguide.css">
-<script language="javascript" src="include/styleguide.js"></script>
-<link rel="shortcut icon" type="image/x-icon" href="https://www.google.com/favicon.ico" />
-<script src="https://cdn.rawgit.com/google/code-prettify/master/loader/run_prettify.js"></script>
-</head>
-<body onload="initStyleGuide();">
-<div id="content">
-<h1>Google Java Style Guide</h1>
-<div class="vertical_toc" id="tocDiv"></div>
-
 <div class="main_body">
 
 <h2 id="s1-introduction">1 Introduction</h2>
 
-<p>This document serves as the <strong>complete</strong> definition of Google's coding standards for
-source code in the Java&#8482; Programming Language. A Java source file is described as being <em>in
-Google Style</em> if and only if it adheres to the rules herein.</p>
-
-<p>Like other programming style guides, the issues covered span not only aesthetic issues of
-formatting, but other types of conventions or coding standards as well. However, this document
-focuses primarily on the <strong>hard-and-fast rules</strong> that we follow universally, and
-avoids giving <em>advice</em> that isn't clearly enforceable (whether by human or tool).
-</p>
-
-
-
+<p>We basically choose Google Style for our project and below is the content of its coding conventions in Java programming language</p>
 <h3 id="s1.1-terminology">1.1 Terminology notes</h3>
 
 <p>In this document, unless otherwise clarified:</p>

@@ -58,8 +58,14 @@ What did we do well?
 
 What should we have done better?
 - We should apply coding style and carry out testing.
-- Some issues underestimated (issue #39). Some issues are created during the sprint. The point estimate is changed during the sprint (issue #39). We should carefully discuss and consider them at the sprint planning meeting.
+- Some issues have been overestimated (issue #69, #92). 
+
+Other matters:
+- Issue #92 and #94 were added during the sprint. This is because we have client meeting every week. The client asks for new features at week 6 meeting and wants to see the new features in week 7. So, there is no choice but to add these new issues during the sprint.
+- For commit aebbcf3, I wrongly referenced #71, should reference #72. I made a mistake.
+- "Branch_#71" was wrongly branched from "Branch_#70", should be branched from "master". I made a mistake.
+- **Bugs of Github. In some pull requests (for example https://github.com/JoeFu/mseproject/pull/95), there is a commit after the pull request has been approved. In fact, I did all commits before requesting review (You can see that these commits occur before the review on Slack, also you can see "I merged 2 commits into master from Branch_#94 3 days ago", which also indicates all commits are before requesting review). I don't know why this happens. I'm not doing commits after I request review. Similar problems also occur in most of my other pull requests.**
+
+**Zeqi Fu**
 
 
-Improvement:
-We can have sprint planning meetings at the start of each sprint to discuss the estimates of all the issues, assign the issues and the person who will be doing it.

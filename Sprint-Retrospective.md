@@ -66,6 +66,15 @@ Other matters:
 - "Branch_#71" was wrongly branched from "Branch_#70", should be branched from "master". I made a mistake.
 - **Bugs of Github. In some pull requests (for example https://github.com/JoeFu/mseproject/pull/95), there is a commit after the pull request has been approved. In fact, I did all commits before requesting review (You can see that these commits occur before the review on Slack, also you can see "I merged 2 commits into master from Branch_#94 3 days ago", which also indicates all commits are before requesting review). I don't know why this happens. I'm not doing commits after I request review. Similar problems also occur in most of my other pull requests.**
 
+**Minh Tam Phan**
+
+What did we do well?
+- Most of necessary wiki pages are available such as coding styles, unit test.
+- The estimates are consistent during the sprint.
+- Code view covers all of issues.
+What should we have done better?
+- Have one issue under estimate(issue #45 - Refactor codes to apply Java coding style)
+
 **Zeqi Fu**
 
 

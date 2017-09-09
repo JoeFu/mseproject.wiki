@@ -81,9 +81,11 @@ What should we have done better?
 What did we do well?
 - We are doing well on the wiki page, include coding style, introduction, Sprint Retrospective, and Burndown charts.
 - Better software process.
+
 What should we have done better?
 - We need have the internal meeting more often to discuss the future work and allocate the job to each teammate.
 - We need to raise up the test with website and PHP files.
+
 Other matters:
 - GitHub issue, I have the issue with GitHub conflict. After I am arranged the Website file (issue #84), the GitHub not allow me to merge, even the review has been approved, and I just merge it by using the command line manually. 
 

@@ -72,6 +72,7 @@ What did we do well?
 - Most of necessary wiki pages are available such as coding styles, unit test.
 - The estimates are consistent during the sprint.
 - Code view covers all of issues.
+
 What should we have done better?
 - Have one issue under estimate(issue #45 - Refactor codes to apply Java coding style)
 

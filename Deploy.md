@@ -1,9 +1,9 @@
 There are several ways to do the deployment, You can choose one of the methods below:
 
 ## Method 1
-Here are the steps for you setup the system:
-<li> 1. Get the Project from GitHub by using this link: <a href ="https://github.com/JoeFu/mseproject">Project Page </a> or <a href="ttps://github.com/JoeFu/mseproject.git"> Clone with HTTPS </a> or <a href="git@github.com:JoeFu/mseproject.git">Clone with SSH</a>.</li>
-<li> 2.Before you put the code into your server, please make sure you got suitable running environment, The running environment please find out in this link <a href="http://studata.tk/runningtime/">Running environment</a>.</li>
+Here are some steps for you to setup the system:
+<li> 1. Get the Project from GitHub by using following link: <a href ="https://github.com/JoeFu/mseproject">Project Page </a> or <a href="ttps://github.com/JoeFu/mseproject.git"> Clone with HTTPS </a> or <a href="git@github.com:JoeFu/mseproject.git"> Clone with SSH</a>.</li>
+<li> 2.Before you put the code into your server, please make sure you have suitable running environment, The running environment please find out in this link <a href="http://studata.tk/runningtime/">Running environment</a>.</li>
 <li> 3. Find out the <b> Website </b> folder inside of the Project files.</li>
 <li> 4. Copy all the files inside of the <b> Website </b> to your target server, <b> Do not include Website folder, all files inside of Website folder </b>if you are using Apache service, put these files into /var/www/html. </li>
 <li> 5. Using MySQL tool, import your data into MySQL database. Test your database connection before you do the next step.</li>

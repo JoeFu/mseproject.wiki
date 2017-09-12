@@ -1,8 +1,9 @@
 <h2>Sprint 1</h2>
 <h3> Week 1 </h3>
 
-
+<a href="https://github.com/JoeFu/mseproject/blob/master/Documents/Meetings/S2%20Week1/Minutes_Week1%20(student-data).pdf">Week 1</a>
 <h3> Week 2 </h3>
+More detail please get the recording <a href="https://www.dropbox.com/s/2b91ac873cu8xxn/Week2%20Recording.mp3?dl=0"> Week 2</a>
 
 <h3> Week 3 </h3>
 
@@ -18,16 +19,19 @@ We got meeting in <b> Room 4.36 (Ingkarni Wardli) at 11:30 am on Thursday 24th A
       <code> Format: <b>Very interested</b>   <b>Interested</b>       <b>Not interested</b> </code>
 <li> Separate questions into several questions.
 <li> Grouping questions based on the content so that readers can be more easy to answer.
+More detail please get the recording <a href="https://www.dropbox.com/s/xsl3m7pduid1ej4/Week5%20Recording.mp3?dl=0"></a>
 <h2> Sprint 3</h2>
 <h3> Week 6<h3>
 
 <li> We have present the charts we have done so far.
 <li> We share our survey design by using MonkeySurvey and We discussed the format and language use.
 <li> Scheduled the next meeting time
+More detail please get the recording <a href="https://www.dropbox.com/s/rml4fygdqjwqbs7/Week6%20recording.mp3?dl=0 "></a>
 
 <h3> Week 7</h3>
 
 Please fill in Week!
+
 <h2> Sprint 4</h2>
 <h3> Week 8</h3>
 

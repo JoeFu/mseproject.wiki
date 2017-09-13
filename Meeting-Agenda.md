@@ -41,8 +41,6 @@ More information please click this link <a href="https://github.com/JoeFu/msepro
 To make sure our customer can have a better user experience, we generate a new dashboard to show the data visually, We need some feedback on the user experience. If possible please have a look our <a href="http://studata.tk/demo"> demo</a> page.
 <li> Function</li>
 We expect high usability, is there any other functions you expected us to do at moment? We have planned to generate a simple query to give researchers an overview of the data. Is it necessary to provide PDF reports for researchers? If you yes, what's your requirement?
-<li>Team work</li>
-We need something to be discussed related to the teamwork.
 
 
 

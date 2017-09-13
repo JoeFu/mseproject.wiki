@@ -17,10 +17,13 @@ More information please click this link <a href="https://github.com/JoeFu/msepro
 # Week7
 
 # Week8
+
 <b>The Week 8 Software Engineering Project B weekly meeting will be held in Room 4.36 (Ingkarni Wardli) at 11:00 am on Thursday 15th Sep 2017</b>
+
 Chair: Zeqi Fu
 ## 1 Apologies
 <li>None
+
 ## 2 Present
 <li>Zeyu Lin
 <li>Zeqi Fu
@@ -28,11 +31,12 @@ Chair: Zeqi Fu
 <li>Christoph Treude
 <li>Nickolas Falkner
 <li>Marian Mihailescu
+
 ## 3 Content
 <li> Survey</li>
-<p>In this meeting we will introduce the final version of the survey. We have generated the survey, and sent link to all the clients, if not, please check the following link:<a href="https://www.surveymonkey.com/r/QSPGSDP"> Survey 1</a>,<a href="https://www.surveymonkey.com/r/TSPYSLB"> Survey 2</a> or go through <a href="http://studata.tk/demo/pages/survey1.html"> student data project </a> offical website.</p>
+<p>In this meeting we will introduce the final version of the survey. We have generated the survey, and sent link to all the clients, if not, please check the following link:<a href="https://www.surveymonkey.com/r/QSPGSDP"> Survey 1</a>,<a href="https://www.surveymonkey.com/r/TSPYSLB"> Survey 2</a> or go through <a href="http://studata.tk/demo/pages/survey1.html"> student data project </a> official website.</p>
 <li>new Dash Board<li>
-To make sure our customer can have a better user experience, we generate a new dashbaord to show the data visualy, We need some feedback about the user experience. If possible please have a look our <a href="http://studata.tk/demo"> demo</a> page.
+To make sure our customer can have a better user experience, we generate a new dashboard to show the data visually, We need some feedback on the user experience. If possible please have a look our <a href="http://studata.tk/demo"> demo</a> page.
 <li> Function<li>
 We expect high usability, is there any other functions you expected us to do at moment? We have planned to generate a simple query to give researchers an overview of the data. Is it necessary to provide PDF reports for researchers? If you yes, what's your requirement?
 <li>Team work</li>

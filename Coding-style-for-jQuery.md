@@ -1,0 +1,1 @@
+http://contribute.jquery.org/style-guide/js/

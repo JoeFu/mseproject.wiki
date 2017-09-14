@@ -37,6 +37,12 @@ Please fill in Week!
 <h2> Sprint 4</h2>
 <h3> Week 8</h3>
 
+<li>Lin show the Web submissions charts and the client requires a new chart to show 'How many students' submission on that day?'</li>
+<li>Some grammar error in the survey. We need correct these errors as soon as possible.</li>
+
+
+More details please get the recording <a href="https://www.dropbox.com/s/n3etfs2ag6kp33k/S2%20Week8.mp3?dl=0">Week 8</a>
+
 <h3> Week 9</h3>
 
 <h2> Sprint 5</h2>

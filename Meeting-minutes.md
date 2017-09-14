@@ -24,6 +24,7 @@ More details please get the recording <a href="https://www.dropbox.com/s/xsl3m7p
 <h2> Sprint 3</h2>
 <h3> Week 6<h3>
 
+We got meeting in <b> Room 4.36 (Ingkarni Wardli) at 11:30 am on Thursday 31th Aug 2017.</b>
 <li> We have present the charts we have done so far.
 <li> We share our survey design by using MonkeySurvey and We discussed the format and language use.
 <li> Scheduled the next meeting time.
@@ -31,12 +32,12 @@ More details please get the recording <a href="https://www.dropbox.com/s/xsl3m7p
 More details please get the recording <a href="https://www.dropbox.com/s/rml4fygdqjwqbs7/Week6%20recording.mp3?dl=0">Week 6</a>
 
 <h3> Week 7</h3>
-
-Please fill in Week!
+We got meeting in <b> Room 4.36 (Ingkarni Wardli) at 11:00 am on Thursday 7th Sep 2017.</b>
+<li> Feedback on charts.</li>
 
 <h2> Sprint 4</h2>
 <h3> Week 8</h3>
-
+We got meeting in <b> Room 4.36 (Ingkarni Wardli) at 11:00 am on Thursday 14th Sep 2017.</b>
 <li>Lin show the Web submissions charts and the client requires a new chart to show 'How many students' submission on that day?'</li>
 <li>Some grammar error in the survey. We need correct these errors as soon as possible.</li>
 

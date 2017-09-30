@@ -3,3 +3,5 @@ This page contains all of test cases of all components of the student data syste
 1. The [test cases](https://github.com/JoeFu/mseproject/blob/master/Documents/Test%20cases/Data%20Importer%20Tool/Testcase_DIT_Moodle.xls) of DataImporter tool.
 
 2. The [test cases](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/service_test.php) of chart module.
+
+3. Here is the website link test [report](https://github.com/JoeFu/mseproject/blob/Branch_%23128/Website/log/website_test.md), Last updated 30 Sep 2017.

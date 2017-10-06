@@ -97,5 +97,4 @@ What did we do well?
 - The estimate of issues was more exact than previous sprints.
 
 What should we have done better?
-
 - We should have divided the sprint 4 into 2 smaller sprints which is two-weeks long rather than 4 weeks.

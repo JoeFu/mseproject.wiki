@@ -88,4 +88,11 @@ What should we have done better?
 
 Other matters:
 - GitHub issue, I have the issue with GitHub conflict. After I am arranged the Website file (issue #84), the GitHub not allow me to merge, even the review has been approved, and I just merge it by using the command line manually. 
+## **Sprint 4 (Week 8-10)**
 
+**Minh Tam Phan**
+What did we do well?
+- We have developed three new features including some new charts for assignments, Data Query functionalities and new user interface of Dashboard.
+- The estimate of issues was more exact than previous sprints.
+What should we have done better?
+- We should have divided the sprint 4 into 2 smaller sprints which is two-weeks long rather than 4 weeks.

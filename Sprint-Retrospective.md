@@ -101,3 +101,18 @@ What did we do well?
 
 What should we have done better?
 - We should have divided the sprint 4 into 2 smaller sprints which is two-weeks long rather than 4 weeks.
+
+**Zeyu Lin:**
+
+What did we do well?
+- We carry out unit test after a function is implemented.
+- We conduct strict code review.
+
+What should we have done better?
+- We should have divided the sprint 4 into 2 smaller sprints which is two-weeks long rather than 4 weeks.
+
+Other matters:
+- The following issues created during the sprint: #121 #122 #123 #124 #125 #126. This is because we have client meeting every week. The client asked for new features at week 8 meeting and wants to see these new features in week 9. So, there is no choice but to add these new issues during the sprint.
+- The computer clock is set correctly now.
+- Commit `ff9dafe` wrongly references "102#", should reference "#102".
+- Commit `7e80640` didn't reference #102, should reference #102.

@@ -1,14 +1,15 @@
-## Sprint 2
+## Sprint 2 (Week 4-5)
 Below is the burndown chart of sprint 2:
 
 ![Sprint 2 burdown chart](https://github.com/JoeFu/mseproject/blob/master/Documents/Burndown%20charts/Sprint2.png)
 
-## Sprint 3
+## Sprint 3 (Week 6-7)
 Below is the burndown chart of sprint 3:
 
 ![Sprint 3 burdown chart](https://github.com/JoeFu/mseproject/blob/master/Documents/Burndown%20charts/Sprint3.png)
 
-## Sprint 4
+## Sprint 4 (Week 8-9)
+Sprint 4 starts from September 11th 2017 to October 6th 2017 because there is a 2-week mid-break between week 8 and week 9.
 Below is the burndown chart of sprint 4:
 
 ![Sprint 4 burdown chart](https://github.com/JoeFu/mseproject/blob/master/Documents/Burndown%20charts/Sprint4.png)

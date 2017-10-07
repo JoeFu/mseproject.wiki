@@ -89,7 +89,9 @@ What should we have done better?
 Other matters:
 - GitHub issue, I have the issue with GitHub conflict. After I am arranged the Website file (issue #84), the GitHub not allow me to merge, even the review has been approved, and I just merge it by using the command line manually. 
 ## **Sprint 4 (Week 8-9)**
-Sprint 4 starts from September 11th 2017 to October 6th 2017 because there is a 2-week mid-break between week 8 and week 9.
+Sprint 4 starts from September 11th 2017 to October 6th 2017 because there is a 2-week mid-break between week 8 and week 9.  
+**Important note: We got your (Taran's) feedback at Sunday, September 24th. We have modified and improved our activities according to the problems you point out (code reivew, computer clock, pull request, issue) after that day. The activities between September 11th and September 24th may still have the problems you mentioned in the feedback. Please don't deduct our mark for wrong activites between September 11th and September 24th because we don't get your feedback until September 24th.**
+
 
 **Minh Tam Phan**
 

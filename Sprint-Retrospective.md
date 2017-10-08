@@ -116,3 +116,18 @@ Other matters:
 - The computer clock is set correctly now.
 - Commit `ff9dafe` wrongly references "102#", should reference "#102".
 - Commit `7e80640` didn't reference #102, should reference #102.
+
+**Zeqi Fu:**
+
+What did we do well?
+- We have released the new dashboard.
+- All the charts meet our clients' requirement.
+- We have better estimate time than the previous sprint.
+
+What should we have done better?
+- We need to divide the sprint into two weeks during the middle break.
+
+Other matters:
+- We have protected the master branch, however, I still can pull files into mater directly. I made a mistake once, And I am using cherry-pick put the files back to the branch and review it again.
+- I need to connect the issue while I pull request, I will improve that part as well.
+

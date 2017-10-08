@@ -60,6 +60,10 @@ We expect high usability, is there any other functions you expected us to do at 
 <li>Marian Mihailescu
 
 ## 3 Content
-<li> </li>
+<li>Demo</li>
+<li>Joe will present the new Dashboard. The improvement and new features on the website.
+<li>Lin will present the charts.
+<li>Tam will present Data Query feature.
+<li>New features please seen http://studata.tk/, Login account: admin, password: admin.
 
 

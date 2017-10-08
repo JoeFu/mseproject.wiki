@@ -43,4 +43,23 @@ To make sure our customer can have a better user experience, we generate a new d
 We expect high usability, is there any other functions you expected us to do at moment? We have planned to generate a simple query to give researchers an overview of the data. Is it necessary to provide PDF reports for researchers? If you yes, what's your requirement?
 
 
+# Week9
+
+<b>The Week 9 Software Engineering Project B weekly meeting will be held in Room 4.36 (Ingkarni Wardli) at 11:00 am on Thursday 5th Oct 2017</b>
+
+<b>Chair: Zeqi Fu</b>
+
+## 1 Apologies
+<li>None
+
+## 2 Present
+<li>Zeyu Lin
+<li>Zeqi Fu
+<li>Minhtam Phan
+<li>Nickolas Falkner
+<li>Marian Mihailescu
+
+## 3 Content
+<li> </li>
+
 

@@ -47,10 +47,10 @@ More details please get the recording <a href="https://www.dropbox.com/s/n3etfs2
 
 <h3> Week 9</h3>
 
-<li>Lin have been show the improvement of the charts</li>
-<li>Zeqi Fu show the new dashboard and client require us integrate the charts and new dashboard together</li>
-<li>Tam present the simple query function which is a handy tools for clients have a quick search function</li>
-
+<li>Lin have been shown the improvement of the charts</li>
+<li>Zeqi Fu show the new dashboard and client require us to integrate the charts and new dashboard together</li>
+<li>Tam present the simple query function which is a handy tool for clients have a quick search function</li>
+More details please get the recording <a href="https://www.dropbox.com/s/518hha6rg6010xx/S2%20Week9.mp3?dl=0">Week 9</a>
 <h2> Sprint 5</h2>
 
 <h3> Week 10</h3>

@@ -85,7 +85,7 @@ We expect high usability, is there any other functions you expected us to do at 
 
 ## 3 Content
 
-<li>Zeyu Lin will present the "Critical Questions" module. 
+<li>Zeyu Lin will present the "<a href="http://studata.tk/dashboard/CriticalQuestions.html">Critical Questions</a>" module. 
 <li>We can link two data sources and link the users of two data sources.
 <li>We can answer a series of questions, e.g. do students who post more get higher mark for assignments?
 <li>We got suitable index page for the website, please refer <a href="http://studata.tk"> Demo </a>.

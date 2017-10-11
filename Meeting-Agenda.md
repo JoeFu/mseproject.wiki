@@ -67,3 +67,32 @@ We expect high usability, is there any other functions you expected us to do at 
 <li>New features please seen <a href="http://studata.tk/">Website Link</a>, Login account: admin, password: admin.
 
 
+# Week10
+
+<b>The Week 10 Software Engineering Project B weekly meeting will be held in Room 4.36 (Ingkarni Wardli) at 11:00 am on Thursday 12th Oct 2017</b>
+
+<b>Chair: Zeqi Fu</b>
+
+## 1 Apologies
+<li>None
+
+## 2 Present
+<li>Zeyu Lin
+<li>Zeqi Fu
+<li>Minhtam Phan
+<li>Nickolas Falkner
+<li>Marian Mihailescu
+
+## 3 Content
+
+<li>Zeyu Lin will present the "Critical Questions" module. 
+<li>We can link two data sources and link the users of two data sources.
+<li>We can answer a series of questions, e.g. do students who post more get higher mark for assignments?
+<li>We got suitable index page for the website, please refer <a href="http://studata.tk"> Demo </a>.
+
+
+
+
+
+
+

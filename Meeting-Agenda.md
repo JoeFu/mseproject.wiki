@@ -89,6 +89,7 @@ We expect high usability, is there any other functions you expected us to do at 
 <li>We can link two data sources and link the users of two data sources.
 <li>We can answer a series of questions, e.g. do students who post more get higher mark for assignments?
 <li>We got suitable index page for the website, please refer <a href="http://studata.tk"> Demo </a>.
+<li>We release our poster,please refer this link:<a href ="https://github.com/JoeFu/mseproject/blob/master/Poster/Stu_data%20Poster.pdf"> Poster</a>
 
 
 

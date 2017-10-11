@@ -71,7 +71,7 @@ We expect high usability, is there any other functions you expected us to do at 
 
 <b>The Week 10 Software Engineering Project B weekly meeting will be held in Room 4.36 (Ingkarni Wardli) at 11:00 am on Thursday 12th Oct 2017</b>
 
-<b>Chair: Zeqi Fu</b>
+<b>Chair: Zeyu Lin</b>
 
 ## 1 Apologies
 <li>None

@@ -55,5 +55,11 @@ More details please get the recording <a href="https://www.dropbox.com/s/518hha6
 
 <h3> Week 10</h3>
 
+<li>We have been shown the Poster and receive the feedabck form our client</li>
+<li>We have show the progress of our website</li>
+<li>Next time we need make sure all the function works fine and prepare the presentation</li>
+More details please get the recording <a href="https://www.dropbox.com/s/47sk8k73xzs1thd/S2%20Week10.mp3?dl=0">Week 10</a>
+<h2> Sprint 5</h2>
+
 <h3> Week 11</h3>
 

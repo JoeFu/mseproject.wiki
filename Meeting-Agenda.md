@@ -113,6 +113,6 @@ We expect high usability, is there any other functions you expected us to do at 
 <a href="http://studata.tk/dashboard/WebSubmissionCharts.html">WebSubmissionCharts</a>,
 <a href="http://studata.tk/dashboard/CriticalQuestions.html">CriticalQuestions</a>.
 
-<li> We have provided the search function for the website. If the user wants search function from the website, you can get the relevant result.
+<li> We have provided the search function for the website. If the user wants search function from the website, you can get the relevant result. <a href="http://www.studata.tk/demo/pages/help.html"> Help Center </a>
 
-<li> We have integrated the old charts into new dashboard. Have a look a <a href="http://www.studata.tk/demo/pages/WebSubmissionCharts.html"> Demo </a>
+<li> We have integrated the old charts into new dashboard. Have a look a <a href="http://www.studata.tk/demo/pages/WebSubmissionCharts.html"> Demo </a>.

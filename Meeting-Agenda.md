@@ -105,6 +105,7 @@ We expect high usability, is there any other functions you expected us to do at 
 <li>Zeqi Fu
 <li>Minhtam Phan
 <li>Marian Mihailescu
+<li>Claudia Szabo
 
 ## 3 Content
 

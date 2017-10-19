@@ -1,5 +1,3 @@
-There are several ways to do the deployment, You can choose one of the methods below:
-
 ## Method
 Here are some steps for you to setup the system:
 <li> 1. Get the Project from GitHub by using following link: <a href ="https://github.com/JoeFu/mseproject">Project Page </a> or <a href="ttps://github.com/JoeFu/mseproject.git"> Clone with HTTPS </a> or <a href="git@github.com:JoeFu/mseproject.git"> Clone with SSH</a>.</li>

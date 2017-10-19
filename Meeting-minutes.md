@@ -59,7 +59,14 @@ More details please get the recording <a href="https://www.dropbox.com/s/518hha6
 <li>We have show the progress of our website</li>
 <li>Next time we need make sure all the function works fine and prepare the presentation</li>
 More details please get the recording <a href="https://www.dropbox.com/s/47sk8k73xzs1thd/S2%20Week10.mp3?dl=0">Week 10</a>
-<h2> Sprint 5</h2>
-
 <h3> Week 11</h3>
+<li> We are required to do the performance analysis in the report
+<li> Modify the result of each assignment horizontally.
+<li>Alphabetical order has to be changed.
+<li>The textboxes should have the same size.
+<li>Change the Filter event name and event context (characters).
+<li>Table page have 'Assignment', header type errors. 
+<h2> Sprint 6</h2>
+
+<h3> Week 12</h3>
 

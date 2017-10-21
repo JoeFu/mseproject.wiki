@@ -13,3 +13,8 @@ Sprint 4 starts from September 11th 2017 to October 6th 2017 because there is a 
 Below is the burndown chart of sprint 4:
 
 ![Sprint 4 burdown chart](https://github.com/JoeFu/mseproject/blob/master/Documents/Burndown%20charts/Sprint4.png)
+
+## Sprint 5 (Week 10-12)
+Below is the burndown chart of sprint 5:
+
+![Sprint 5 burdown chart](https://github.com/JoeFu/mseproject/blob/master/Documents/Burndown%20charts/Sprint5.png)

@@ -6,7 +6,7 @@ Our database is given by clients which include <b>forum CSV files</b> and <b>web
 
 Following points are what we have done to solve the problem we described above.
 
-<li> We provide <a href="http://www.studata.tk/demo/pages/Moodlecharts.html">Moodle Charts </a> to show the students forum activities by charts.
+<li> We provide Moodle Charts (<a href="http://studata.tk/dashboard/MoodleCharts.html"> Original version (Working version) </a>,<a href="http://www.studata.tk/demo/pages/Moodlecharts.html"> Another version </a>) to show the students forum activities by charts.
 
 <li> We provide <a href="http://www.studata.tk/demo/pages/WebSubmissionCharts.html">Websubmission Charts</a> to show the students websubmisson destribution by charts.
 

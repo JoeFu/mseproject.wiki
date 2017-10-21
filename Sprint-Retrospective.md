@@ -149,5 +149,15 @@ Reasons for creating these issues during the sprint:
 #180, #182: due to the errors when the codes were deployed on server, I had to fix the errors to let the codes work on server.   
 #194, #198: Nick and Claudia provided feedback of the poster in week 10, I had to modify the poster because it was due in week 11.  
 
+**Minh Tam Phan:**
+
+What did we do well?
+- All of the requirements have been implemented and tested.
+- We have received some good feedback from clients about what we have demonstrated in client meetings.
+
+What should we have done better?
+- The time has not been allocated appropriately. There was more capacity than expectation.
+
+
 
 

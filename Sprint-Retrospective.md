@@ -131,3 +131,23 @@ Other matters:
 - We have protected the master branch, however, I still can pull files into mater directly. I made a mistake once, And I am using cherry-pick put the files back to the branch and review it again.
 - I need to connect the issue while I pull request, I will improve that part as well.
 
+## **Sprint 5 (Week 10-11)**
+Sprint 5 starts from October 7th 2017 to October 20th 2017.  
+
+**Zeyu Lin:**
+
+What did we do well?
+- We almost finished implementation. The project can be delivered on time.
+- We updated some documentation.
+
+What should we have done better?
+- We did lots of work in this sprint. The actual total hours we worked in this sprint is far more than the required total hours. We should have spread the work evenly in all sprints. We should have done more work in previous sprints.
+
+Other matters:
+- Issues created during the sprint: #180, #182, #194, #198. 
+Reasons for creating these issues during the sprint:  
+#180, #182: due to the errors when the codes were deployed on server, I had to fix the errors to let the codes work on server.   
+#194, #198: Nick and Claudia provided feedback of the poster in week 10, I had to modify the poster because it was due in week 11.  
+
+
+

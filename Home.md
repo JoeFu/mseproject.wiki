@@ -8,7 +8,7 @@ Following points are what we have done to solve the problem we described above.
 
 <li> We provide Moodle Charts (<a href="http://studata.tk/dashboard/MoodleCharts.html"> Original version (Working version) </a>,<a href="http://www.studata.tk/demo/pages/Moodlecharts.html"> Another version </a>) to show the students forum activities by charts.
 
-<li> We provide <a href="http://www.studata.tk/demo/pages/WebSubmissionCharts.html">Websubmission Charts</a> to show the students websubmisson destribution by charts.
+<li> We provide Websubmission Charts (<a href="http://studata.tk/dashboard/WebSubmissionCharts.html"> Original version </a>,<a href="http://studata.tk/demo/pages/WebSubmissionCharts.html"> Another version </a>) to show the students websubmisson destribution by charts.
 
 <li> We provide <a href="http://www.studata.tk/dashboard/CriticalQuestions.html">Critical Questions</a> to show the realtionships between students forum activities and websubmissions.
 

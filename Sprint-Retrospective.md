@@ -158,6 +158,18 @@ What did we do well?
 What should we have done better?
 - The time has not been allocated appropriately. There was more capacity than expectation.
 
+**Zeqi Fu:**
+
+What did we do well?
+
+- We finished almost the implement and we can delivery the platform on time.
+- We put more effort into the project.
+
+
+What should we have done better?
+- We have received some feedback from clients and we will modify the project based on these feedback.
+- We need the internal meeting to know and discuss each member's work. 
+
 
 
 

@@ -14,7 +14,7 @@ Below is the burndown chart of sprint 4:
 
 ![Sprint 4 burndown chart](https://github.com/JoeFu/mseproject/blob/master/Documents/Burndown%20charts/Sprint4.png)
 
-## Sprint 5 (Week 10-12)
+## Sprint 5 (Week 10-11)
 Below is the burndown chart of sprint 5:
 
 ![Sprint 5 burndown chart](https://github.com/JoeFu/mseproject/blob/master/Documents/Burndown%20charts/Sprint5.png)

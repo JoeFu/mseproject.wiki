@@ -136,23 +136,21 @@ We expect high usability, is there any other functions you expected us to do at 
 
 ## 3 Content
 
-<li> Rehearse the talking and demo to be delivered at Ingenuity.
+<li> Rehearse the talking, demo to be delivered at Ingenuity and receive feedback.
 
 
 
 ## 4 Notes
 
-<li> Previously some charts and related functions were not working on the server. We have fixed the problems. Now all the charts and related functions are working on the server. The following changes of "Charts and analysis module" 
-have been made according to Claudia's feedback. Here are the links to the three pages of "Charts and analysis module". Please choose "MSE", "2012", "Semester 2", "Assignment 2" when browsing these pages.
+<li> Previously some charts and related functions were not working on the server. We have fixed the problems. Now all the charts and related functions are working on the server. Here are the links to the three pages of "Charts and analysis module". Please choose "MSE", "2012", "Semester 2", "Assignment 2" when browsing these pages.
 <a href="http://studata.tk/dashboard/MoodleCharts.html">MoodleCharts</a>,
 <a href="http://studata.tk/dashboard/WebSubmissionCharts.html">WebSubmissionCharts</a>,
 <a href="http://studata.tk/dashboard/CriticalQuestions.html">CriticalQuestions</a>.
-1. Change y-axis name from "Number of students submit" to "Number of students".
-2. Move WebSubmission charts a bit down from the drop-down boxes.
-3. Provide a button to show/hide semester and assignments start/end day. By default, the
-	information is not displayed. Besides, start/end day of the semester and 
-	assignment is compressed into one line.
-4. Change the option name from "Alphabetical order" to "Chronological order".
-5. Align the text box of auto-complete.
-6. Change the button name from "Filter event name and event context" to "Update".
+The following changes of "Charts and analysis module" have been made according to Claudia's feedback. 
+* 1. Change y-axis name from "Number of students submit" to "Number of students".
+* 2. Move WebSubmission charts a bit down from the drop-down boxes.
+* 3. Provide a button to show/hide semester and assignments start/end day. By default, the information is not displayed. Besides, start/end day of the semester and assignment is compressed into one line.
+* 4. Change the option name from "Alphabetical order" to "Chronological order".
+* 5. Align the text box of auto-complete.
+* 6. Change the button name from "Filter event name and event context" to "Update".
 

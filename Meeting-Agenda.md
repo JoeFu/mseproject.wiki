@@ -120,12 +120,12 @@ We expect high usability, is there any other functions you expected us to do at 
 
 # Week 12
 
-<b>The Week 11 Software Engineering Project B weekly meeting will be held in Room 4.36 (Ingkarni Wardli) at 11:00 am on Thursday 19th Oct 2017</b>
+<b>The Week 11 Software Engineering Project B weekly meeting will be held in Room 4.36 (Ingkarni Wardli) at 11:00 am on Thursday 26th Oct 2017</b>
 
 <b>Chair: Zeyu Lin</b>
 
 ## 1 Apologies
-<li>Nickolas Falkner
+
 
 ## 2 Present
 <li>Zeyu Lin
@@ -133,6 +133,7 @@ We expect high usability, is there any other functions you expected us to do at 
 <li>Minhtam Phan
 <li>Marian Mihailescu
 <li>Claudia Szabo
+<li>Nickolas Falkner
 
 ## 3 Content
 

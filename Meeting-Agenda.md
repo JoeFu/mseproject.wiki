@@ -146,8 +146,8 @@ We expect high usability, is there any other functions you expected us to do at 
 <a href="http://studata.tk/dashboard/MoodleCharts.html">MoodleCharts</a>,
 <a href="http://studata.tk/dashboard/WebSubmissionCharts.html">WebSubmissionCharts</a>,
 <a href="http://studata.tk/dashboard/CriticalQuestions.html">CriticalQuestions</a>.
-The following changes of "Charts and analysis module" have been made according to Claudia's feedback. 
-* 1. Change y-axis name from "Number of students submit" to "Number of students".
+The following changes of "Charts and analysis module" have been made according to Claudia's feedback.   
+* Change y-axis name from "Number of students submit" to "Number of students".
 * 2. Move WebSubmission charts a bit down from the drop-down boxes.
 * 3. Provide a button to show/hide semester and assignments start/end day. By default, the information is not displayed. Besides, start/end day of the semester and assignment is compressed into one line.
 * 4. Change the option name from "Alphabetical order" to "Chronological order".

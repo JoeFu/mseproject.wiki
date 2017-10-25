@@ -144,7 +144,7 @@ We expect high usability, is there any other functions you expected us to do at 
 
 
 
-## 4 Notes
+## 4 Others
 
 <li> Previously some charts and related functions were not working on the server. We have fixed the problems. Now all the charts and related functions are working on the server. Here are the links to the three pages of "Charts and analysis module". Please choose "MSE", "2012", "Semester 2", "Assignment 2" when browsing these pages.
 <a href="http://studata.tk/dashboard/MoodleCharts.html">MoodleCharts</a>,

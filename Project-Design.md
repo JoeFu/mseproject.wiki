@@ -27,3 +27,11 @@ The following picture is the architecture of the tool for importing data from da
 ![DataImporter Tool Architecture](https://github.com/JoeFu/mseproject/blob/master/Documents/UI%20design/DataImporterTool_Architecture.png)
 
 On the user interface, which is written by using Swing library, users select the data source file(Excel format for Moodle Forum and Text format for Web Submission) and then make a JSON request to Restful API to conduct a query to save data into tables of database. The Restful API module is mainly implemented by utilizing Jersey Framework while Hibernate is used to get access to database. Lastly, the database is managed by MySQL database server.
+
+## 5. Data Query architecture
+
+The following picture is the architecture of the Data Query module:
+
+![Data Query module architecture](https://github.com/JoeFu/mseproject/blob/master/Documents/UI%20design/DataQuery_Architecture.png)
+
+The architecture of Data Query module slightly shares a similarity to the architecture of Data Importing tool. Although the flows of sending requests and receiving responses of Data Query module and Data Importing tool through Rest API are identical, the technologies which were used are different. While Jersey Framework was utilized to implement Rest API, the Slim Framework was used for the Data Query module. There is a difference of usage because Data Importing tool is Java-based application, while most of codes at server side of the website are written by PHP. Another difference is that Hibernate ORM was used in Data Importing tool, while PHP Data Objects (PDO) was used in Data Query module at the data access layer.

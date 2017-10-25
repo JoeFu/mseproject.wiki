@@ -128,12 +128,15 @@ We expect high usability, is there any other functions you expected us to do at 
 
 
 ## 2 Present
+<li>Nickolas Falkner
+<li>Claudia Szabo
+<li>Marian Mihailescu
 <li>Zeyu Lin
 <li>Zeqi Fu
 <li>Minhtam Phan
-<li>Marian Mihailescu
-<li>Claudia Szabo
-<li>Nickolas Falkner
+
+
+
 
 ## 3 Content
 

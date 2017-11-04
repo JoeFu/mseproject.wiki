@@ -5,9 +5,9 @@ This page contains all test codes and test reports of all components of the stud
 -----------------------------------------------------------
 **Testing for charts and analysis module (Zeyu Lin's component)**
 
-2. The [test cases and testing result](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/service_test.php) of backend php.
+2. The [test cases and test result](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/service_test.php) of backend php.
 
-3. [Link test report 1](https://github.com/JoeFu/mseproject/blob/master/Website/log/Link%20test%20report%201%20for%20charts%20and%20analysis%20module%20(Check%20links%20and%20anchors%20in%20Web%20pages).pdf) (Check links and anchors in all the html pages in the folder "dashboard" using the Link Checker : https://validator.w3.org/checklink).
+3. [Link test report 1](https://github.com/JoeFu/mseproject/blob/master/Website/log/Link%20test%20report%201%20for%20charts%20and%20analysis%20module%20(Check%20links%20and%20anchors%20in%20Web%20pages).pdf) (Check links and anchors in all the html pages in the folder "dashboard" using the Link Checker: https://validator.w3.org/checklink).
 
 3. [Link test report 2](https://github.com/JoeFu/mseproject/blob/master/Website/log/Link%20test%20report%202%20for%20charts%20and%20analysis%20module%20(Check%20the%20correctness%20of%20hyperlinks%20in%20web%20pages).pdf) (Check the correctness of all the hyperlinks in all the html pages in the folder "dashboard").
 -----------------------------------------------------------

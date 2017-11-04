@@ -3,7 +3,7 @@ This page contains all test codes and test reports of all components of the stud
 1. The [test cases](https://github.com/JoeFu/mseproject/blob/master/Documents/Test%20cases/Data%20Importer%20Tool/Testcase_DIT_Moodle.xls) of DataImporter tool.
 
 -----------------------------------------------------------
-**Testing for charts and analysis module (Zeyu Lin's component, including [MoodleCharts.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/MoodleCharts.html), [WebsubmissionCharts.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/WebsubmissionCharts.html), [CriticalQuestions.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/CriticalQuestions.html), [controller.php](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/controller.php), [service_class.php](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/service_class.php))**
+**Testing for charts and analysis module (Zeyu Lin's component, including the following codes in the folder "dashboard" [MoodleCharts.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/MoodleCharts.html), [WebsubmissionCharts.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/WebsubmissionCharts.html), [CriticalQuestions.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/CriticalQuestions.html), [controller.php](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/controller.php), [service_class.php](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/service_class.php))**
 
 2. The [test cases and test result](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/service_test.php) of backend php.
 

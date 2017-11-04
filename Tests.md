@@ -12,7 +12,7 @@ This page contains all test codes and test reports of all components of the stud
 3. [Link test report 2](https://github.com/JoeFu/mseproject/blob/master/Website/log/Link%20test%20report%202%20for%20charts%20and%20analysis%20module%20(Check%20the%20correctness%20of%20hyperlinks%20in%20web%20pages).pdf) (Check the correctness of all the hyperlinks in all the html pages in the folder "dashboard").
 -----------------------------------------------------------
 
-3. Here is the website link test [report](https://github.com/JoeFu/mseproject/blob/Branch_%23128/Website/log/website_test.md), Last updated 30 Sep 2017.
+5. Here is the website link test [report](https://github.com/JoeFu/mseproject/blob/Branch_%23128/Website/log/website_test.md), Last updated 30 Sep 2017.
 
-4. Lastest web link test [report](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Website%20test/website_link_coverage.md), Last updated 25 Oct 2017.
-5. Update the Demo index page backend PHP test [report](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Website%20test/Service%20Test%20Report.pdf) and API PHP test [report](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Website%20test/APIs%20Test%20Report.pdf).
+6. Lastest web link test [report](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Website%20test/website_link_coverage.md), Last updated 25 Oct 2017.
+7. Update the Demo index page backend PHP test [report](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Website%20test/Service%20Test%20Report.pdf) and API PHP test [report](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Website%20test/APIs%20Test%20Report.pdf).

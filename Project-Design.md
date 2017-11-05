@@ -35,3 +35,13 @@ The following picture is the architecture of the Data Query module:
 ![Data Query module architecture](https://github.com/JoeFu/mseproject/blob/master/Documents/UI%20design/DataQuery_Architecture.png)
 
 The architecture of Data Query module slightly shares a similarity to the architecture of Data Importing tool. Although the flows of sending requests and receiving responses of Data Query module and Data Importing tool through Rest API are identical, the technologies which were used are different. While Jersey Framework was utilized to implement Rest API, the Slim Framework was used for the Data Query module. There is a difference of usage because Data Importing tool is Java-based application, while most of codes at server side of the website are written by PHP. Another difference is that Hibernate ORM was used in Data Importing tool, while PHP Data Objects (PDO) was used in Data Query module at the data access layer.
+
+## 6. Charts and analysis module architecture
+
+charts and analysis module (Zeyu Lin's component) includes the following codes in the folder "Website/dashboard" [MoodleCharts.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/MoodleCharts.html), [WebsubmissionCharts.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/WebsubmissionCharts.html), [CriticalQuestions.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/CriticalQuestions.html), [controller.php](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/controller.php), [service_class.php](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/service_class.php)
+
+The following picture is the architecture of the Data Query module:
+
+![Data Query module architecture](https://github.com/JoeFu/mseproject/blob/master/Documents/UI%20design/DataQuery_Architecture.png)
+
+The architecture of Data Query module slightly shares a similarity to the architecture of Data Importing tool. Although the flows of sending requests and receiving responses of Data Query module and Data Importing tool through Rest API are identical, the technologies which were used are different. While Jersey Framework was utilized to implement Rest API, the Slim Framework was used for the Data Query module. There is a difference of usage because Data Importing tool is Java-based application, while most of codes at server side of the website are written by PHP. Another difference is that Hibernate ORM was used in Data Importing tool, while PHP Data Objects (PDO) was used in Data Query module at the data access layer.

@@ -7,9 +7,9 @@ This page contains all test codes and test reports of all components of the stud
 
 2. The [test cases](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/service_test.php) and [test result](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Charts%20and%20analysis%20module/Unit%20tests%20result%20for%20backend%20php.pdf) of backend php.
 
-3. [Link test report 1](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Charts%20and%20analysis%20module/Link%20test%20report%202%20for%20charts%20and%20analysis%20module%20(Check%20the%20correctness%20of%20hyperlinks%20in%20web%20pages).pdf) (Check links and anchors in all the html pages in the folder "Website/dashboard" using the Link Checker: https://validator.w3.org/checklink).
+3. [Link test report 1](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Charts%20and%20analysis%20module/Link%20test%20report%201%20for%20charts%20and%20analysis%20module%20(Check%20links%20and%20anchors%20in%20Web%20pages).pdf) (Check links and anchors in all the html pages in the folder "Website/dashboard" using the Link Checker: https://validator.w3.org/checklink).
 
-3. [Link test report 2](https://github.com/JoeFu/mseproject/blob/master/Website/log/Link%20test%20report%202%20for%20charts%20and%20analysis%20module%20(Check%20the%20correctness%20of%20hyperlinks%20in%20web%20pages).pdf) (Check the correctness of all the hyperlinks in all the html pages in the folder "Website/dashboard").
+3. [Link test report 2](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Charts%20and%20analysis%20module/Link%20test%20report%202%20for%20charts%20and%20analysis%20module%20(Check%20the%20correctness%20of%20hyperlinks%20in%20web%20pages).pdf) (Check the correctness of all the hyperlinks in all the html pages in the folder "Website/dashboard").
 -----------------------------------------------------------
 
 5. Here is the website link test [report](https://github.com/JoeFu/mseproject/blob/Branch_%23128/Website/log/website_test.md), Last updated 30 Sep 2017.

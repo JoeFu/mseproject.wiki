@@ -185,7 +185,7 @@ What should we have done better?
 - We should have cleaned up and organized the repository earlier.
 
 Other matters:
-- Issues created during the sprint: #237, because some indent errors were noticed in the codes.
+- Issue created during the sprint: #237, because some indent errors were noticed in the codes.
 - Issues in Icebox closed: #16, #17. These two issues were closed because we didn't implement them due to time constraints 
 and their low priority.
 - Commit `f20e1e8` did not reference #212, should reference #212.

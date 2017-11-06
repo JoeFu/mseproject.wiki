@@ -176,18 +176,21 @@ Sprint 6 starts from October 21st 2017 to November 6th 2017.
 **Zeyu Lin:**
 
 What did we do well?
-- We have better and more accurate point estimates.
+- Our project got honourable mention (there are in total 2 prizes and 3 honourable mentions for the 44 projects of school of computer science) at Ingenuity and our poster got positive feedback from visitors.
+- We have better and more accurate point estimates compared with previous sprints.
 - We cleaned up the repository and updated wiki pages.
 
+
 What should we have done better?
-- 
+- We should have cleaned up and organized the repository earlier.
 
 Other matters:
-- Issues created during the sprint: #180, #182, #194, #198. 
-Reasons for creating these issues during the sprint:  
-#180, #182: due to the errors when the codes were deployed on server, I had to fix the errors to let the codes work on server.   
-#194, #198: Nick and Claudia provided feedback of the poster in week 10, I had to modify the poster because it was due in week 11.  
-
+- Issues created during the sprint: #237, because some indent errors were noticed in the codes.
+- Issues in Icebox closed: #16, #17. These two issues were closed because we didn't implement them due to time constraints 
+and their low priority.
+- Commit `f20e1e8` did not reference #212, should reference #212.
+- Commit `7db5290` was made before pull request #239, but it appeared after pull request (in issue #213) due to clock problem.
+- I worked 36 hours (rather than 60 hours) in this sprint because I have almost finished implementation in Sprint 5. So I fixed some errors, made some minor changes according to clients' feedback, did some testing and updated wiki pages in this sprint. 
 
 
 

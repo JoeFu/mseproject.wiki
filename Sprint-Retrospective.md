@@ -190,7 +190,7 @@ Other matters:
 and their low priority.
 - Commit `f20e1e8` did not reference #212, should reference #212.
 - Commit `7db5290` was made before pull request #239, but it appeared after pull request (in issue #213) due to clock problem.
-- I worked 36 hours (rather than 60 hours) in this sprint because I have almost finished implementation in Sprint 5. So I fixed some errors, made some minor changes according to clients' feedback, did some testing and updated wiki pages in this sprint. 
+- I only worked 36 hours in this sprint because I have almost finished implementation in Sprint 5. So I fixed some errors, made some minor changes according to clients' feedback, did some testing and updated wiki pages in this sprint. 
 
 
 

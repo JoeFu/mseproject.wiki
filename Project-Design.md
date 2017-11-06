@@ -64,3 +64,4 @@ The presentation layer sends AJAX request to the business logic layer. The reaso
 
 The database of this project is MySQL, which is an open-source relational database management system (RDBMS). The major advantage of MySQL is that it is free and it can work on different platforms, including Windows, Linux, Unix and so on. It is stable, fast and it supports multi-threads and multi-users. Besides, MySQL is the most common database used with PHP. PHP combined with MySQL are cross-platform (one may develop in Windows and deploy on a Linux platform).
 
+-------------------------------

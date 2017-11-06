@@ -58,5 +58,4 @@ Development log, please refer <a href="https://github.com/JoeFu/mseproject/blob/
 
 If you want to know how we implement the website, please follow the following link below:
 
-<li> <a href="https://github.com/JoeFu/mseproject/wiki/Coding-style"> Coding style </a>
 <li> <a href="https://github.com/JoeFu/mseproject/wiki/Meeting-minutes"> Meeting minutes </a>

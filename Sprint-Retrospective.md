@@ -170,6 +170,24 @@ What should we have done better?
 - We have received some feedback from clients and we will modify the project based on these feedback.
 - We need the internal meeting to know and discuss each member's work. 
 
+## **Sprint 6 (Week 12-Swot week)**
+Sprint 6 starts from October 21st 2017 to November 6th 2017.  
+
+**Zeyu Lin:**
+
+What did we do well?
+- We have better and more accurate point estimates.
+- We cleaned up the repository and updated wiki pages.
+
+What should we have done better?
+- 
+
+Other matters:
+- Issues created during the sprint: #180, #182, #194, #198. 
+Reasons for creating these issues during the sprint:  
+#180, #182: due to the errors when the codes were deployed on server, I had to fix the errors to let the codes work on server.   
+#194, #198: Nick and Claudia provided feedback of the poster in week 10, I had to modify the poster because it was due in week 11.  
+
 
 
 

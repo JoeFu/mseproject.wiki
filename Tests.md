@@ -1,6 +1,6 @@
 This page contains all test codes and test reports of all components of the student data system. 
 
-1. The [test cases](https://github.com/JoeFu/mseproject/blob/master/Documents/Test%20cases/Data%20Importer%20Tool/Testcase_DIT_Moodle.xls) of DataImporter tool.
+1. The [test cases](https://github.com/JoeFu/mseproject/blob/master/Documents/Test/Data%20Importer%20Tool/Testcase_DIT_Moodle.xls) of DataImporter tool.
 
 -----------------------------------------------------------
 **Testing for charts and analysis module (Zeyu Lin's component, which includes the following codes in the folder "Website/dashboard": [MoodleCharts.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/MoodleCharts.html), [WebsubmissionCharts.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/WebsubmissionCharts.html), [CriticalQuestions.html](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/CriticalQuestions.html), [controller.php](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/controller.php), [service_class.php](https://github.com/JoeFu/mseproject/blob/master/Website/dashboard/service_class.php))**

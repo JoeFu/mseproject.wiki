@@ -42,4 +42,4 @@ Charts and analysis module (Zeyu Lin's component) includes the following codes i
 
 The following picture is the architecture of charts and analysis module:
 
-![Data Query module architecture](https://github.com/JoeFu/mseproject/blob/master/Documents/Architecture%20and%20design/DataQuery_Architecture.png)
+![Data Query module architecture](https://github.com/JoeFu/mseproject/blob/master/Documents/Architecture%20and%20design/ChartsAndAnalysisModule_Architecture.jpg)

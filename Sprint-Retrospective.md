@@ -113,7 +113,7 @@ What should we have done better?
 
 Other matters:
 - The following issues created during the sprint: #121 #122 #123 #124 #125 #126. This is because we have client meeting every week. The client asked for new features at week 8 meeting and wants to see these new features in week 9. So, there is no choice but to add these new issues during the sprint.
-- The computer clock is set correctly now.
+- The computer clock is set correctly now. Previously the computer clock is wrong and some commits appear after pull request (these commits are actually made before the pull request).
 - Commit `ff9dafe` wrongly references "102#", should reference "#102".
 - Commit `7e80640` didn't reference #102, should reference #102.
 

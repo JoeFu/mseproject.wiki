@@ -1,6 +1,6 @@
 Welcome to the Student-Data Project wiki!
 
-The Universiry of Adelaide, School of Computer Seciece has <b>12</b> years of Moodle and WebSubmission data. These data have been collected. The problem now is organising it for searching and trend analysis.
+The Universiry of Adelaide, School of Computer Science has <b>12</b> years of Moodle and WebSubmission data. These data have been collected. The problem now is organising it for searching and trend analysis.
 <br><br>
 Our database is given by clients which include <b>forum CSV files</b> and <b>web-submission</b> files.<br> 
 

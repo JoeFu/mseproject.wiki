@@ -20,7 +20,7 @@ Below is the burndown chart of sprint 5:
 ![Sprint 5 burndown chart](https://github.com/JoeFu/mseproject/blob/master/Documents/Burndown%20charts/Sprint5.png)
 
 ## Sprint 6 (Week 12-Swot week)
-Sprint 6 starts from October 21st 2017 to November 6th 2017.
+Sprint 6 starts from October 21st 2017 to November 6th 2017.  
 Below is the burndown chart of sprint 6:
 
 ![Sprint 6 burndown chart](https://github.com/JoeFu/mseproject/blob/master/Documents/Burndown%20charts/Sprint6.png)

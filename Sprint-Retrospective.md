@@ -206,3 +206,19 @@ What should we have done better?
 - The indent of poster should have been more accurate.
  
 
+**Zeqi Fu:**
+
+What did we do well?
+- Our project got the honourable mention at Ingenuity.
+- Positive feedback from visitors for the Poster.
+- Good communication ever.
+- Wiki pages updated.
+- Good Software Process.
+
+
+What should we have done better?
+- Clean up the workshop earlier
+
+
+
+

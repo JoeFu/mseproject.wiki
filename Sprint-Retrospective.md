@@ -192,5 +192,15 @@ and their low priority.
 - Commit `7db5290` was made before pull request #239, but it appeared after pull request (in issue #213) due to clock problem.
 - I only worked 36 hours in this sprint because I have almost finished implementation in Sprint 5. So I fixed some errors, made some minor changes according to clients' feedback, did some testing and updated wiki pages in this sprint. 
 
-
+**Minh Tam Phan:**
+What did we do well?
+- We mostly received good feedback from visitors during the Ingenuity this year.
+- The poster was slightly impressive to visitors.
+- We achieved an honourable mention award in the Ingenuity (there are in total 2 prizes and 3 honourable mentions for the 44 projects of school of computer science) at Ingenuity and our poster got positive feedback from visitors.
+- Our estimation for issues have more accurate results than previous sprints.
+- We cleaned up the repository and updated wiki pages.
+What should we have done better?
+- We should have cleaned up and organized the repository earlier.
+- The indent of poster should have been more accurate.
+ 
 
